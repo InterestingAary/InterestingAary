@@ -27,7 +27,6 @@ I'm a **B.Tech CCE student** who enjoys taking ideas from *"what if?"* to someth
   <img src="https://ghstats.dev/api/mini?username=InterestingAary&metric=followers&label=Community&color=22c55e&style=for-the-badge" alt="Followers" />
 </p>
 
-- 🚀 **Recently shipped:** [DSAglazzer](https://interestingaary.github.io/DSAglazzer/) — 365-day heatmap + streaks + calendar + analytics + PWA (live) — now 3 shipped (DSAglazzer, Rural Guards, Birthday Wishes)
 - 🔭 **Currently:** Iterating on portfolio polish and practicing DSA daily
 - 🌱 **Learning:** Advanced TypeScript/React, PWA internals, Game Development, AI-assisted Development, Cybersecurity
 - 🎮 **Exploring:** Roblox Studio & Unreal Engine basics
